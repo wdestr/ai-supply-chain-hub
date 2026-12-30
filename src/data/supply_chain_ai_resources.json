@@ -2,7 +2,7 @@
   "metadata": {
     "title": "AI in Supply Chain Resource Hub Database",
     "version": "3.0",
-    "last_updated": "2025-02",
+    "last_updated": "2026-12",
     "total_resources": 475,
     "notes": "Resources verified through web research Feb 2025-Feb 2026. V3.0 added 30 use cases, 25 general tools, 25 platforms, and 30 learning resources covering emerging areas: autonomous planning, generative AI, digital twins, sustainability/carbon tracking, cold chain monitoring, pharma supply chain, food safety, fashion demand sensing, and autonomous delivery. Funding figures and customer lists are based on publicly available information and may not be current."
   },
@@ -3193,7 +3193,7 @@
       "name": "o9 Solutions",
       "url": "https://www.o9solutions.com",
       "founded": "2014",
-      "funding": "$295M+ raised (KKR led Series C)",
+      "funding": "$295M round (Jan 2022) plus $116M (Jul 2023, led by General Atlantic's BeyondNetZero) at a $3.7B valuation",
       "description": "AI-powered 'Digital Brain' platform integrating demand, supply, finance, and commercial planning into a unified system. Uses Enterprise Knowledge Graph technology to model entire value chains. Rated 4.7/5 on Gartner Peer Insights.",
       "function": "Supply Chain Planning / S&OP / IBP",
       "key_customers": [
@@ -3209,7 +3209,7 @@
       "name": "Kinaxis",
       "url": "https://www.kinaxis.com",
       "founded": "1984",
-      "funding": "Public company (TSX: KXS, ~$4B market cap)",
+      "funding": "Public company (TSX: KXS, about CAD 6.8B market cap, Dec 2026)",
       "description": "Cloud-based concurrent planning platform (Maestro) enabling real-time what-if scenario analysis across all supply chain functions. 40,000+ users in 100 countries. Pioneered fast in-memory scenario simulation.",
       "function": "Supply Chain Planning / S&OP",
       "key_customers": [
@@ -3265,7 +3265,7 @@
       "url": "https://www.project44.com",
       "founded": "2014",
       "funding": "$800M+ raised",
-      "description": "Leading supply chain visibility platform (Movement) providing real-time multi-modal tracking, predictive ETAs, and AI-powered supply chain intelligence. 1,400+ telematics integrations, 80+ TMS/ERP integrations, 230,000+ carrier connections.",
+      "description": "Leading supply chain visibility platform (Movement) providing real-time multi-modal tracking, predictive ETAs, and AI-powered supply chain intelligence. 1,400+ telematics integrations, 80+ TMS/ERP integrations, 280,000+ carriers on its network.",
       "function": "Supply Chain Visibility",
       "key_customers": [
         "Amazon",
@@ -3277,7 +3277,7 @@
     },
     {
       "name": "FourKites",
-      "url": "https://www.fourkites.com",
+      "url": "https://www.fourkites.ai",
       "founded": "2014",
       "funding": "$200M+ raised",
       "description": "Real-time supply chain visibility platform tracking 3M+ daily shipments. Intelligent Control Tower unifies real-time data, digital twins, and AI for predictive insights. Named Leader in Gartner Magic Quadrant for RTTVP.",
@@ -4443,6 +4443,19 @@
       "function": "Logistics Automation / Data Ingestion",
       "key_customers": [],
       "ai_approach": "AI-powered data ingestion engine with advanced OCR and document understanding for parsing logistics documents. Email copilot that automatically processes RFQs and operational communications. Warehouse order automation that extracts order details and syncs to WMS in under 30 seconds with validation layer for flagging errors before they reach the WMS."
+    },
+    {
+      "name": "OAASIS",
+      "url": "https://oaasis.ai",
+      "founded": "2024",
+      "funding": "\u20ac7.4M total (HGT Invest), including \u20ac4.5M in Dec 2026",
+      "description": "Supply chain planning software from the Netherlands, aimed at mid-market consumer goods companies. Covers demand forecasting, supply and capacity planning, inventory, production, material requirements and shelf life in one system, with planning experts available alongside the software.",
+      "function": "Supply Chain Planning / S&OP / IBP",
+      "key_customers": [
+        "e-Luscious",
+        "\u00c9lala Tequila"
+      ],
+      "ai_approach": "Combines mathematical optimization with AI to produce forecasts and recommend procurement, production and inventory decisions. AI agents support planners inside the platform."
     }
   ],
   "learning_resources": [
