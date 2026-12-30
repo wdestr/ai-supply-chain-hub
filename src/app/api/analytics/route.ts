@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { after, NextRequest, NextResponse } from 'next/server';
 import { createAdminClient } from '@/lib/supabase/admin';
 import { rateLimit } from '@/lib/api-auth';
 
@@ -18,13 +18,11 @@ export async function POST(request: NextRequest) {
   }
 
   const supabase = createAdminClient();
-  // Fire and forget — log errors but don't block the response
-  supabase
-    .from('page_views')
-    .insert({ path, referrer })
-    .then(({ error }) => {
-      if (error) console.error('Analytics insert failed:', error.message);
-    });
+  // Runs after the response, and keeps the function alive until the insert finishes.
+  after(async () => {
+    const { error } = await supabase.from('page_views').insert({ path, referrer });
+    if (error) console.error('Analytics insert failed:', error.message);
+  });
 
   return NextResponse.json({ ok: true });
 }

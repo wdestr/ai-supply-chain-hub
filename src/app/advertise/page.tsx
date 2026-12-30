@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import catalog from '@/data/supply_chain_ai_resources.json';
 
 export const metadata: Metadata = {
   title: 'Advertise',
   description:
-    'Reach 10,000+ supply chain and AI professionals. Feature your tool, platform, or service on the AI in Supply Chain Resource Hub.',
+    'Put your tool, platform, or service in front of supply chain teams comparing AI options on the AI in Supply Chain Resource Hub.',
 };
 
 const tiers = [
@@ -13,7 +14,7 @@ const tiers = [
     price: '$299',
     period: '/month',
     highlight: true,
-    badge: 'Most Popular',
+    badge: null,
     description:
       'Get a "Featured" badge on your tool or platform card with priority placement at the top of your category.',
     features: [
@@ -65,10 +66,9 @@ const tiers = [
 ];
 
 const stats = [
-  { value: '10K+', label: 'Monthly visitors' },
-  { value: '475+', label: 'Indexed resources' },
-  { value: '93', label: 'AI platforms listed' },
-  { value: '84', label: 'AI tools listed' },
+  { value: `${catalog.use_cases.length + catalog.general_tools.length + catalog.platforms.length + catalog.learning_resources.length}`, label: 'Resources listed' },
+  { value: `${catalog.platforms.length}`, label: 'AI platforms listed' },
+  { value: `${catalog.general_tools.length}`, label: 'AI tools listed' },
 ];
 
 const audience = [
@@ -79,6 +79,10 @@ const audience = [
 ];
 
 const faqs = [
+  {
+    q: 'How much traffic does the site get?',
+    a: 'We are a young site and don\'t publish a visitor number we can\'t back up. Ask and we\'ll share what we have measured so far. Your links are tracked, so you can also check visits in your own analytics.',
+  },
   {
     q: 'How quickly do featured listings go live?',
     a: 'Within 1–2 business days of payment confirmation. We\'ll send you a confirmation with your listing preview.',
@@ -152,7 +156,7 @@ export default function AdvertisePage() {
       {/* Stats Bar */}
       <section className="border-y border-white/10 bg-white/[0.02]">
         <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
             {stats.map((s) => (
               <div key={s.label} className="text-center">
                 <div className="text-3xl font-extrabold text-white">{s.value}</div>

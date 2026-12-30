@@ -218,7 +218,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
 
             <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/5 p-5">
               <h3 className="text-sm font-semibold text-white mb-2">Get Featured</h3>
-              <p className="text-xs text-slate-400 mb-3">Reach 10K+ supply chain professionals monthly.</p>
+              <p className="text-xs text-slate-400 mb-3">Get in front of supply chain teams comparing AI platforms.</p>
               <Link href="/advertise" className="block text-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-500 transition-colors">
                 View Listing Options
               </Link>
